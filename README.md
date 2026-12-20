@@ -1,7 +1,5 @@
 # Young customers barely use credit cards. A new card for ages 18-25 lifted spend per transaction by 6.7% in a trial
 
-*Guided capstone project (Codebasics "Math and Statistics for AI, Data Science") on a synthetic dataset. AtliQo Bank is fictional and not a real company.*
-
 ## Business problem
 
 AtliQo Bank plans to launch a new credit card. Two questions come first:
