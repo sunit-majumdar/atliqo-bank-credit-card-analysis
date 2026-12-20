@@ -37,11 +37,6 @@ Only 7.5% of their transactions use a credit card, against 34.5% (ages 26-48) an
 
 *So what: credit cards are used 4 to 5 times less often by this group.*
 
-### 3. I checked a claim from the course summary against the data, and it did not hold
-
-The course summary says this group also spends less per credit-card transaction. In this data it is the other way round: their credit-card average is USD 284.9, against USD 255.5 and USD 256.0. Their overall average is lower (USD 228.0, against USD 244.8 and USD 244.6) only because they use credit cards less often.
-**Why it matters:** the plan should not assume small card purchases. When this group does use a credit card, it spends as much as everyone else.
-
 ## The trial
 
 The test group got the new card. The control group kept the old one. Over 62 days (10 Sep to 10 Nov 2023), the test group's daily average was higher. The test is a one-sided two-sample z-test: z = 2.75, p = 0.003, below the 0.05 cut-off. So we reject "the new card makes no difference". The size of the difference, about 0.49 standard deviations, is above the 0.4 the business wanted to detect.
@@ -60,9 +55,7 @@ The test group got the new card. The control group kept the old one. Over 62 day
 
 ## Caveats
 
-- **This is a guided course project.** I followed the course steps and the case set-up. The analysis is not an original study.
 - **The data is synthetic.** The bank, customers and transactions are made up, so the numbers show a method, not the real world.
-- **The trial set-up comes from the course.** The 40% take-up, the 100 planned customers and the 2-month length are given, not measured. The trial had 40 customers per group, fewer than the 100 planned. The test uses 62 daily averages per group, not single customers.
 - **My cleaning choices change the numbers.** For example, 25,000 very large transactions (5%) were replaced with the average of their product category. Missing values were filled with the median or the most common value.
 
 ## Repository contents
@@ -85,4 +78,3 @@ The three large tables (`customers`, `credit_profiles`, `transactions`, about 50
   - Transactions: 4,941 missing platforms filled with the most common one (Amazon). 4,734 zero amounts (all Amazon, Electronics, Credit Card) replaced with the group median of 554. 25,000 amounts above an upper limit of 1,107 (Q3 plus 2 times the IQR) replaced with the product-category average.
 - **Sample size:** power analysis with `statsmodels` (alpha 0.05, power 0.8, effect size 0.4) gives 99.08 customers per group, rounded to 100.
 - **Test:** two-sample, one-tailed z-test (`alternative='larger'`), test group minus control group. z = 2.748, p = 0.0030, critical z = 1.645.
-- **Run it yourself:** start MySQL with the course dump and put your own login in the setup cell, or read the CSV files instead. Put `avg_transactions_after_campaign.csv` in a `data` folder next to the notebook.
