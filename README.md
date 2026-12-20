@@ -25,6 +25,7 @@ Customers aged 18-25 have an average annual income of USD 37,091, a credit limit
 **Why it matters:** few lenders give this group a real credit line. A card built for first-time borrowers faces little competition inside this customer base.
 
 ![Credit limit by age group](images/3_credit_limit.png)
+
 *So what: the 18-25 group's limit is about 5% of the next group's. There is room to grow.*
 
 ### 2. They shop online a lot, but not with credit cards
@@ -33,6 +34,7 @@ Only 7.5% of their transactions use a credit card, against 34.5% (ages 26-48) an
 **Why it matters:** the spending is already there. The card only has to win the payment. A card with rewards on these categories fits how they shop.
 
 ![Credit card share of transactions](images/2_credit_card_share.png)
+
 *So what: credit cards are used 4 to 5 times less often by this group.*
 
 ### 3. I checked a claim from the course summary against the data, and it did not hold
