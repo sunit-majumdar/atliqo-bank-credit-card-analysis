@@ -49,13 +49,14 @@ The test group got the new card. The control group kept the old one. Over 62 day
 | Action | Owner | Expected impact | Metric to track |
 | --- | --- | --- | --- |
 | Launch the card to customers aged 18-25 first | Growth / marketing team | A higher average transaction amount, as in the trial (my expectation, not measured at scale) | Average transaction amount per customer |
-| Repeat the trial with more customers before a full launch | Analytics lead | A firmer answer than 40 customers per group can give (my expectation, not measured) | p-value and size of the difference in the new trial |
+| Repeat the trial with the planned 100 customers per group before a full launch | Analytics lead | We learn whether the 6.7% lift holds with more customers (my expectation, not measured) | Size of the difference and p-value (below 0.05 means luck is unlikely) |
 | Offer rewards on Fashion & Apparel, Electronics and Beauty & Personal Care | Product team | More credit-card use in the categories this group already buys (my expectation, not measured) | Share of transactions paid by credit card (now 7.5%) |
-| Start with a low credit limit and raise it as customers repay | Credit risk team | A safe first credit line for a group with a 484 average score (my expectation, not measured) | Share of debt above the credit limit and repayment rate |
+| Start new young customers on a small credit limit and raise it step by step | Credit risk team | Fewer customers borrowing more than they can repay (my expectation, not measured) | Average credit utilisation (debt as a share of the limit) |
 
 ## Caveats
 
 - **The data is synthetic.** The bank, customers and transactions are made up, so the numbers show a method, not the real world.
+- **The trial is small.** It had 40 customers per group, fewer than the 100 that the sample-size calculation asked for. The test uses 62 daily averages per group, not single customers.
 - **My cleaning choices change the numbers.** For example, 25,000 very large transactions (5%) were replaced with the average of their product category. Missing values were filled with the median or the most common value.
 
 ## Repository contents
@@ -66,7 +67,7 @@ The test group got the new card. The control group kept the old one. Over 62 day
 | `data/avg_transactions_after_campaign.csv` | Trial results, 62 days (small file, included) |
 | `images/` | Charts used in this README |
 
-The three large tables (`customers`, `credit_profiles`, `transactions`, about 500,000 transaction rows) are not in this repository because of their size. They come from the Codebasics course, which provides a SQL dump (`E_MasterCardDump.sql`) and CSV files.
+The three large tables (`customers`, `credit_profiles`, `transactions`, about 500,000 transaction rows) are not in this repository because of their size.
 
 ## Appendix: technical details
 
